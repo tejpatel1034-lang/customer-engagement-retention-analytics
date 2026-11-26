@@ -1,0 +1,3 @@
+StickyCustomer,Customers,Churned,ChurnRate,Segment
+0,8194,1941,0.23688064437393214,All others
+1,1806,96,0.053156146179401995,"Sticky (active, 2 products, tenure>=3)"

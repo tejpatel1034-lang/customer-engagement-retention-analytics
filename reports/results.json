@@ -1,0 +1,440 @@
+{
+  "rows": 10000,
+  "overall_churn": 0.2037,
+  "high_balance_threshold": 127644.24,
+  "validation_all_passed": true,
+  "kpis": {
+    "Engagement Retention Ratio": {
+      "active_churn": 0.14269073966220153,
+      "inactive_churn": 0.26850897092183956,
+      "churn_ratio_inactive_to_active": 1.8817547064195856,
+      "retention_ratio_active_to_inactive": 1.1720024255365056
+    },
+    "High-Balance Disengagement Rate": {
+      "high_balance_customers": 2500,
+      "inactive_high_balance": 1247,
+      "disengagement_rate": 0.4988,
+      "churn_rate_inactive_high_balance": 0.30473135525260625,
+      "churn_rate_active_high_balance": 0.16919393455706305,
+      "churn_rate_high_balance": 0.2368,
+      "balance_lost_inactive_high_balance": 56855222.12
+    },
+    "Credit Card Stickiness Score": {
+      "card_churn": 0.20184266477675408,
+      "no_card_churn": 0.20814940577249574,
+      "stickiness_score": 1.0079645592763546
+    }
+  },
+  "profiles": [
+    {
+      "EngagementProfile": "Active Engaged",
+      "Customers": 2588,
+      "Churned": 250,
+      "ChurnRate": 0.09659969088098919,
+      "ShareOfCustomers": 0.2588,
+      "ShareOfChurners": 0.12272950417280314
+    },
+    {
+      "EngagementProfile": "Active Low-Product",
+      "Customers": 2563,
+      "Churned": 485,
+      "ChurnRate": 0.18923136948888022,
+      "ShareOfCustomers": 0.2563,
+      "ShareOfChurners": 0.23809523809523808
+    },
+    {
+      "EngagementProfile": "Inactive Disengaged",
+      "Customers": 3602,
+      "Churned": 922,
+      "ChurnRate": 0.25596890616324264,
+      "ShareOfCustomers": 0.3602,
+      "ShareOfChurners": 0.452626411389298
+    },
+    {
+      "EngagementProfile": "Inactive High-Balance",
+      "Customers": 1247,
+      "Churned": 380,
+      "ChurnRate": 0.30473135525260625,
+      "ShareOfCustomers": 0.1247,
+      "ShareOfChurners": 0.18654884634266078
+    }
+  ],
+  "product_depth": [
+    {
+      "NumOfProducts": 1,
+      "Customers": 5084,
+      "Churned": 1409,
+      "ChurnRate": 0.27714398111723054,
+      "RetentionRate": 0.7228560188827695,
+      "ProductDepthIndex": 0.9077684526971864
+    },
+    {
+      "NumOfProducts": 2,
+      "Customers": 4590,
+      "Churned": 348,
+      "ChurnRate": 0.07581699346405228,
+      "RetentionRate": 0.9241830065359478,
+      "ProductDepthIndex": 1.1605965170613435
+    },
+    {
+      "NumOfProducts": 3,
+      "Customers": 266,
+      "Churned": 220,
+      "ChurnRate": 0.8270676691729323,
+      "RetentionRate": 0.17293233082706772,
+      "ProductDepthIndex": 0.21716982396969448
+    },
+    {
+      "NumOfProducts": 4,
+      "Customers": 60,
+      "Churned": 60,
+      "ChurnRate": 1.0,
+      "RetentionRate": 0.0,
+      "ProductDepthIndex": 0.0
+    }
+  ],
+  "single_vs_multi": [
+    {
+      "ProductSegment": "Multi-product",
+      "Customers": 4916,
+      "Churned": 628,
+      "ChurnRate": 0.1277461350691619
+    },
+    {
+      "ProductSegment": "Single-product",
+      "Customers": 5084,
+      "Churned": 1409,
+      "ChurnRate": 0.27714398111723054
+    }
+  ],
+  "sticky": [
+    {
+      "StickyCustomer": 0,
+      "Customers": 8194,
+      "Churned": 1941,
+      "ChurnRate": 0.23688064437393214,
+      "Segment": "All others"
+    },
+    {
+      "StickyCustomer": 1,
+      "Customers": 1806,
+      "Churned": 96,
+      "ChurnRate": 0.053156146179401995,
+      "Segment": "Sticky (active, 2 products, tenure>=3)"
+    }
+  ],
+  "rsi": [
+    {
+      "RSIBand": "Weak (0-25)",
+      "Customers": 155,
+      "AvgRSI": 18.480606463572066,
+      "ChurnRate": 0.7354838709677419
+    },
+    {
+      "RSIBand": "Moderate (25-50)",
+      "Customers": 3721,
+      "AvgRSI": 40.901281820387325,
+      "ChurnRate": 0.27304488040849234
+    },
+    {
+      "RSIBand": "Strong (50-75)",
+      "Customers": 1862,
+      "AvgRSI": 61.49568898898561,
+      "ChurnRate": 0.22395273899033297
+    },
+    {
+      "RSIBand": "Very Strong (75-100)",
+      "Customers": 4262,
+      "AvgRSI": 85.82135813523992,
+      "ChurnRate": 0.11496949788831534
+    }
+  ],
+  "salary_balance": [
+    {
+      "SalaryBalanceFlag": "Aligned",
+      "Customers": 7863,
+      "Churned": 1619,
+      "AvgBalance": 73680.48546101995,
+      "AvgSalary": 99535.13167238967,
+      "ChurnRate": 0.20590105557675187
+    },
+    {
+      "SalaryBalanceFlag": "High balance, below-median salary",
+      "Customers": 1246,
+      "Churned": 286,
+      "AvgBalance": 148883.81677367576,
+      "AvgSalary": 50345.16059390048,
+      "ChurnRate": 0.22953451043338685
+    },
+    {
+      "SalaryBalanceFlag": "High salary, zero balance",
+      "Customers": 891,
+      "Churned": 132,
+      "AvgBalance": 0.0,
+      "AvgSalary": 174553.9712345679,
+      "ChurnRate": 0.14814814814814814
+    }
+  ],
+  "auc": {
+    "Behavioural (engagement + products)": [
+      0.7767676819765528,
+      0.015787718292164417
+    ],
+    "Demographic only": [
+      0.7756368328188671,
+      0.008769843045267973
+    ],
+    "Combined": [
+      0.86578773398195,
+      0.0029624773297016876
+    ]
+  },
+  "at_risk_count": 867,
+  "at_risk_balance": 128770304.52,
+  "logit": [
+    {
+      "Feature": "IsActiveMember",
+      "Coefficient": -1.1036653295130612,
+      "OddsRatio": 0.33165323476322456,
+      "p_value": 2.9256473106272914e-70
+    },
+    {
+      "Feature": "Products_2",
+      "Coefficient": -1.5288978490311003,
+      "OddsRatio": 0.2167744538767885,
+      "p_value": 6.521983885678802e-110
+    },
+    {
+      "Feature": "Products_3plus",
+      "Coefficient": 2.8190322403049795,
+      "OddsRatio": 16.760622565970085,
+      "p_value": 9.298674750470847e-59
+    },
+    {
+      "Feature": "HasCrCard",
+      "Coefficient": -0.06326126127748748,
+      "OddsRatio": 0.9386981961598642,
+      "p_value": 0.32322815666612903
+    },
+    {
+      "Feature": "HighBalance",
+      "Coefficient": -0.06661857100220057,
+      "OddsRatio": 0.9355519799436969,
+      "p_value": 0.3120753025371148
+    },
+    {
+      "Feature": "Tenure",
+      "Coefficient": -0.01913006673820152,
+      "OddsRatio": 0.9810517517426891,
+      "p_value": 0.05795763196175073
+    },
+    {
+      "Feature": "Age",
+      "Coefficient": 0.07147034163487762,
+      "OddsRatio": 1.0740862945854184,
+      "p_value": 7.714556494755013e-148
+    },
+    {
+      "Feature": "Germany",
+      "Coefficient": 0.9076540071178248,
+      "OddsRatio": 2.4785011615228596,
+      "p_value": 8.829408138461718e-47
+    },
+    {
+      "Feature": "Female",
+      "Coefficient": 0.526417547991761,
+      "OddsRatio": 1.6928568541673559,
+      "p_value": 3.928315325930727e-19
+    },
+    {
+      "Feature": "CreditScore_100",
+      "Coefficient": -0.06970021957147869,
+      "OddsRatio": 0.9326733752253433,
+      "p_value": 0.021372510879756185
+    },
+    {
+      "Feature": "Salary_100k",
+      "Coefficient": 0.044380682297635886,
+      "OddsRatio": 1.0453802369008058,
+      "p_value": 0.38685083782696994
+    }
+  ],
+  "significance": [
+    {
+      "Variable": "Age",
+      "Test": "Mann-Whitney U",
+      "EffectSize": 0.4641414997973876,
+      "p_value": 3.2104014319371675e-230,
+      "Significant": true
+    },
+    {
+      "Variable": "NumOfProducts",
+      "Test": "Chi-square",
+      "EffectSize": 0.38776660009689345,
+      "p_value": 0.0,
+      "Significant": true
+    },
+    {
+      "Variable": "RelationshipStrength",
+      "Test": "Mann-Whitney U",
+      "EffectSize": 0.3395217485682277,
+      "p_value": 4.83348146254403e-124,
+      "Significant": true
+    },
+    {
+      "Variable": "RSIBand",
+      "Test": "Chi-square",
+      "EffectSize": 0.24333466023736366,
+      "p_value": 5.154413758371038e-128,
+      "Significant": true
+    },
+    {
+      "Variable": "EngagementProfile",
+      "Test": "Chi-square",
+      "EffectSize": 0.18040478830123213,
+      "p_value": 3.0691589041310355e-70,
+      "Significant": true
+    },
+    {
+      "Variable": "Geography",
+      "Test": "Chi-square",
+      "EffectSize": 0.17356708697916934,
+      "p_value": 3.8303176053541544e-66,
+      "Significant": true
+    },
+    {
+      "Variable": "IsActiveMember",
+      "Test": "Chi-square",
+      "EffectSize": 0.15587987094005423,
+      "p_value": 8.785858269303703e-55,
+      "Significant": true
+    },
+    {
+      "Variable": "Balance",
+      "Test": "Mann-Whitney U",
+      "EffectSize": 0.15546509873752745,
+      "p_value": 1.1158399379149222e-28,
+      "Significant": true
+    },
+    {
+      "Variable": "Gender",
+      "Test": "Chi-square",
+      "EffectSize": 0.10626315006669113,
+      "p_value": 2.2482100097131755e-26,
+      "Significant": true
+    },
+    {
+      "Variable": "CreditScore",
+      "Test": "Mann-Whitney U",
+      "EffectSize": 0.03338556927902492,
+      "p_value": 0.01986866117272834,
+      "Significant": true
+    },
+    {
+      "Variable": "Tenure",
+      "Test": "Mann-Whitney U",
+      "EffectSize": 0.019942504086308377,
+      "p_value": 0.16219376122918827,
+      "Significant": false
+    },
+    {
+      "Variable": "EstimatedSalary",
+      "Test": "Mann-Whitney U",
+      "EffectSize": 0.017317760326339915,
+      "p_value": 0.22705150930153783,
+      "Significant": false
+    },
+    {
+      "Variable": "HasCrCard",
+      "Test": "Chi-square",
+      "EffectSize": 0.006865404569611379,
+      "p_value": 0.49237236141554686,
+      "Significant": false
+    }
+  ],
+  "product_activity": [
+    {
+      "NumOfProducts": 1,
+      "IsActiveMember": 0,
+      "Customers": 2521,
+      "ChurnRate": 0.3665212217374058,
+      "Status": "Inactive"
+    },
+    {
+      "NumOfProducts": 1,
+      "IsActiveMember": 1,
+      "Customers": 2563,
+      "ChurnRate": 0.18923136948888022,
+      "Status": "Active"
+    },
+    {
+      "NumOfProducts": 2,
+      "IsActiveMember": 0,
+      "Customers": 2144,
+      "ChurnRate": 0.09888059701492537,
+      "Status": "Inactive"
+    },
+    {
+      "NumOfProducts": 2,
+      "IsActiveMember": 1,
+      "Customers": 2446,
+      "ChurnRate": 0.05560098119378577,
+      "Status": "Active"
+    },
+    {
+      "NumOfProducts": 3,
+      "IsActiveMember": 0,
+      "Customers": 153,
+      "ChurnRate": 0.8823529411764706,
+      "Status": "Inactive"
+    },
+    {
+      "NumOfProducts": 3,
+      "IsActiveMember": 1,
+      "Customers": 113,
+      "ChurnRate": 0.7522123893805309,
+      "Status": "Active"
+    },
+    {
+      "NumOfProducts": 4,
+      "IsActiveMember": 0,
+      "Customers": 31,
+      "ChurnRate": 1.0,
+      "Status": "Inactive"
+    },
+    {
+      "NumOfProducts": 4,
+      "IsActiveMember": 1,
+      "Customers": 29,
+      "ChurnRate": 1.0,
+      "Status": "Active"
+    }
+  ],
+  "balance_activity": [
+    {
+      "BalanceBand": "Zero",
+      "Active": 0.09610250934329952,
+      "Inactive": 0.1834862385321101
+    },
+    {
+      "BalanceBand": "0-50k",
+      "Active": 0.2,
+      "Inactive": 0.5142857142857142
+    },
+    {
+      "BalanceBand": "50-100k",
+      "Active": 0.13584905660377358,
+      "Inactive": 0.2689075630252101
+    },
+    {
+      "BalanceBand": "100-150k",
+      "Active": 0.18386108273748722,
+      "Inactive": 0.3349358974358974
+    },
+    {
+      "BalanceBand": "150k+",
+      "Active": 0.16288659793814433,
+      "Inactive": 0.29958677685950413
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Check,Passed,Detail
+All expected columns present,True,13/13 columns found
+No missing values,True,0 nulls
+CustomerId is unique,True,0 duplicates
+No duplicate rows,True,0 duplicates
+"Binary consistency: HasCrCard in {0,1}",True,0 invalid values
+"Binary consistency: IsActiveMember in {0,1}",True,0 invalid values
+"Binary consistency: Exited in {0,1}",True,0 invalid values
+NumOfProducts within 1-4,True,range 1-4
+Balance non-negative,True,min 0.00
+EstimatedSalary positive,True,min 11.58
+Tenure within 0-10 years,True,range 0-10
+Age plausible (18-100),True,range 18-92
+"Geography in {France, Spain, Germany}",True,"France, Germany, Spain"
+"Gender in {Male, Female}",True,"Female, Male"
+Churn label plausible (5%-50% positive),True,churn rate 20.37%
+Churn label has both classes,True,"classes [np.int64(0), np.int64(1)]"
